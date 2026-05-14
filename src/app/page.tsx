@@ -12,7 +12,7 @@ import MetricCardFourteen from '@/components/sections/metrics/MetricCardFourteen
 import NavbarStyleFullscreen from '@/components/navbar/NavbarStyleFullscreen/NavbarStyleFullscreen';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import TestimonialCardTwo from '@/components/sections/testimonial/TestimonialCardTwo';
-import { BarChart3, ShieldCheck, TrendingUp, Users } from "lucide-react";
+import { ShieldCheck } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -36,6 +36,7 @@ export default function LandingPage() {
         { name: "Features", id: "#features" },
         { name: "Testimonials", id: "#testimonials" },
         { name: "FAQ", id: "#faq" },
+        { name: "Contact", id: "#contact" }
       ]}
       brandName="FinPremium"
       button={{ text: "Get Started", href: "#contact" }}
@@ -64,6 +65,7 @@ export default function LandingPage() {
       subdescription="Our advisors work round-the-clock to ensure your portfolio meets your bespoke goals."
       icon={ShieldCheck}
       imageSrc="http://img.b2bpic.net/free-photo/modern-minimalist-office_23-2151780739.jpg"
+      useInvertedBackground={false}
     />
   </div>
 
@@ -74,6 +76,7 @@ export default function LandingPage() {
       title="Comprehensive Financial Services"
       description="Tailored solutions that empower your wealth management."
       gridVariant="bento-grid"
+      useInvertedBackground={false}
       features={[
         { title: "Digital Banking", description: "Secure banking infrastructure.", imageSrc: "http://img.b2bpic.net/free-photo/3d-illustration-wrong-password-screen-red-lock_107791-16604.jpg", titleImageSrc: "http://img.b2bpic.net/free-photo/3d-illustration-wrong-password-screen-red-lock_107791-16604.jpg", buttonText: "Learn More" },
         { title: "Analytics", description: "Data-driven insights.", imageSrc: "http://img.b2bpic.net/free-photo/dollar-sign-white-background_23-2147931149.jpg", titleImageSrc: "http://img.b2bpic.net/free-photo/dollar-sign-white-background_23-2147931149.jpg", buttonText: "Learn More" }
@@ -85,6 +88,7 @@ export default function LandingPage() {
       <MetricCardFourteen
       tag="Proven Impact"
       title="Numbers That Matter"
+      useInvertedBackground={false}
       metrics={[
         { id: "1", value: "$500M+", description: "Assets Managed" },
         { id: "2", value: "99.9%", description: "Operational Uptime" },
@@ -97,6 +101,9 @@ export default function LandingPage() {
       <SocialProofOne
       names={["Global Bank", "Trust Financial", "Market Insight", "Capital Growth"]}
       title="Our Trusted Partners"
+      description="Recognized by industry leaders worldwide."
+      textboxLayout="default"
+      useInvertedBackground={false}
     />
   </div>
 
@@ -105,6 +112,7 @@ export default function LandingPage() {
       title="Client Success Stories"
       animationType="depth-3d"
       textboxLayout="default"
+      useInvertedBackground={false}
       testimonials={[
         { id: "1", name: "Sarah Jenkins", role: "Entrepreneur", testimonial: "The guidance provided was unmatched in precision.", imageSrc: "http://img.b2bpic.net/free-photo/portrait-successful-businesswoman-with-charming-smile-posing-street-with-interesting-architecture-background_613910-14034.jpg" }
       ]}
@@ -116,6 +124,7 @@ export default function LandingPage() {
       title="Frequently Asked Questions"
       textboxLayout="split"
       faqsAnimation="slide-up"
+      useInvertedBackground={false}
       faqs={[
         { id: "1", title: "Is my data secure?", content: "Yes, we use top-tier encryption." },
         { id: "2", title: "Can I start small?", content: "Yes, we have plans for all stages." }
@@ -129,6 +138,8 @@ export default function LandingPage() {
       title="Ready to get started?"
       description="Let's build your financial future together today."
       buttons={[{ text: "Schedule Consultation", href: "#contact" }]}
+      useInvertedBackground={false}
+      background={{ variant: "plain" }}
     />
   </div>
 
