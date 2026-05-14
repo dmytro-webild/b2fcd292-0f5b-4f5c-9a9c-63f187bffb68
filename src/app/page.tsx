@@ -110,6 +110,7 @@ export default function LandingPage() {
   <div id="testimonials" data-section="testimonials">
       <TestimonialCardTwo
       title="Client Success Stories"
+      description="See how we have helped clients achieve their financial goals through personalized strategies."
       animationType="depth-3d"
       textboxLayout="default"
       useInvertedBackground={false}
@@ -122,6 +123,7 @@ export default function LandingPage() {
   <div id="faq" data-section="faq">
       <FaqDouble
       title="Frequently Asked Questions"
+      description="Get the answers you need about our services and process."
       textboxLayout="split"
       faqsAnimation="slide-up"
       useInvertedBackground={false}
