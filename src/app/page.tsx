@@ -2,16 +2,17 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import ContactCenter from '@/components/sections/contact/ContactCenter';
-import FaqBase from '@/components/sections/faq/FaqBase';
-import FeatureCardTwentySeven from '@/components/sections/feature/FeatureCardTwentySeven';
-import FooterBaseCard from '@/components/sections/footer/FooterBaseCard';
-import HeroSplitDualMedia from '@/components/sections/hero/HeroSplitDualMedia';
-import InlineImageSplitTextAbout from '@/components/sections/about/InlineImageSplitTextAbout';
-import MetricCardEleven from '@/components/sections/metrics/MetricCardEleven';
-import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
+import ContactCTA from '@/components/sections/contact/ContactCTA';
+import FaqDouble from '@/components/sections/faq/FaqDouble';
+import FeatureCardTwentyNine from '@/components/sections/feature/featureCardTwentyNine/FeatureCardTwentyNine';
+import FooterBase from '@/components/sections/footer/FooterBase';
+import HeroBillboardCarousel from '@/components/sections/hero/HeroBillboardCarousel';
+import TestimonialAboutCard from '@/components/sections/about/TestimonialAboutCard';
+import MetricCardFourteen from '@/components/sections/metrics/MetricCardFourteen';
+import NavbarStyleFullscreen from '@/components/navbar/NavbarStyleFullscreen/NavbarStyleFullscreen';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
-import TestimonialCardTwelve from '@/components/sections/testimonial/TestimonialCardTwelve';
+import TestimonialCardTwo from '@/components/sections/testimonial/TestimonialCardTwo';
+import { BarChart3, ShieldCheck, TrendingUp, Users } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -19,160 +20,124 @@ export default function LandingPage() {
         defaultButtonVariant="bounce-effect"
         defaultTextAnimation="background-highlight"
         borderRadius="rounded"
-        contentWidth="small"
-        sizing="largeSmallSizeMediumTitles"
-        background="fluid"
-        cardStyle="solid"
-        primaryButtonStyle="flat"
-        secondaryButtonStyle="radial-glow"
-        headingFontWeight="normal"
+        contentWidth="mediumLarge"
+        sizing="largeSizeMediumTitles"
+        background="noiseDiagonalGradient"
+        cardStyle="glass-elevated"
+        primaryButtonStyle="diagonal-gradient"
+        secondaryButtonStyle="glass"
+        headingFontWeight="bold"
     >
       <ReactLenis root>
   <div id="nav" data-section="nav">
-      <NavbarStyleApple
+      <NavbarStyleFullscreen
       navItems={[
         { name: "About", id: "#about" },
-        { name: "Services", id: "#features" },
+        { name: "Features", id: "#features" },
         { name: "Testimonials", id: "#testimonials" },
         { name: "FAQ", id: "#faq" },
       ]}
       brandName="FinPremium"
+      button={{ text: "Get Started", href: "#contact" }}
     />
   </div>
 
   <div id="hero" data-section="hero">
-      <HeroSplitDualMedia
-      background={{ variant: "gradient-bars" }}
+      <HeroBillboardCarousel
+      background={{ variant: "sparkles-gradient" }}
       title="Premium Financial Growth, Redefined."
       description="Secure your future with sophisticated investment strategies and personalized financial planning designed for global success."
       tag="Trusted Finance Expert"
-      buttons={[
-        { text: "Get Started", href: "#contact" },
-        { text: "Learn More", href: "#about" },
-      ]}
+      buttons={[{ text: "Get Started", href: "#contact" }]}
       mediaItems={[
-        { imageSrc: "http://img.b2bpic.net/free-photo/isolated-copy-space-screen-running-laptop-fintech-annual-reports_482257-126520.jpg", imageAlt: "financial dashboard UI" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/abstract-luxury-soft-red-background-christmas-valentines-layout-design-studio-room-web-template-business-report-with-smooth-circle-gradient-color_1258-71780.jpg", imageAlt: "financial advisor documents" }
+        { imageSrc: "http://img.b2bpic.net/free-photo/isolated-copy-space-screen-running-laptop-fintech-annual-reports_482257-126520.jpg" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/abstract-luxury-soft-red-background-christmas-valentines-layout-design-studio-room-web-template-business-report-with-smooth-circle-gradient-color_1258-71780.jpg" }
       ]}
-      mediaAnimation="blur-reveal"
-      rating={5}
-      ratingText="Rated 5.0/5.0 by 500+ clients"
     />
   </div>
 
   <div id="about" data-section="about">
-      <InlineImageSplitTextAbout
-      useInvertedBackground={false}
-      heading={[
-        { type: "text", content: "Our Legacy of Excellence" },
-        { type: "image", src: "http://img.b2bpic.net/free-photo/modern-minimalist-office_23-2151780739.jpg", alt: "modern luxury office interior" },
-      ]}
+      <TestimonialAboutCard
+      tag="Legacy of Excellence"
+      title="Our Approach to Wealth"
+      description="We combine heritage and innovation to secure your assets for generations."
+      subdescription="Our advisors work round-the-clock to ensure your portfolio meets your bespoke goals."
+      icon={ShieldCheck}
+      imageSrc="http://img.b2bpic.net/free-photo/modern-minimalist-office_23-2151780739.jpg"
     />
   </div>
 
   <div id="features" data-section="features">
-      <FeatureCardTwentySeven
+      <FeatureCardTwentyNine
       animationType="slide-up"
       textboxLayout="split"
-      useInvertedBackground={true}
-      features={[
-        {
-          id: "f1",          title: "Digital Banking",          descriptions: ["State-of-the-art secure banking infrastructure for global access."],
-          imageSrc: "http://img.b2bpic.net/free-photo/3d-illustration-wrong-password-screen-red-lock_107791-16604.jpg",          imageAlt: "cyber security icon 3d"
-        },
-        {
-          id: "f2",          title: "Portfolio Analytics",          descriptions: ["Advanced data-driven insights for smarter investment decisions."],
-          imageSrc: "http://img.b2bpic.net/free-photo/dollar-sign-white-background_23-2147931149.jpg",          imageAlt: "growth chart abstract"
-        },
-        {
-          id: "f3",          title: "Risk Mitigation",          descriptions: ["Comprehensive protection plans designed to safeguard your assets."],
-          imageSrc: "http://img.b2bpic.net/free-photo/protection-accessible-permission-verification-security-concept_53876-144425.jpg",          imageAlt: "compliance security shield"
-        }
-      ]}
       title="Comprehensive Financial Services"
-      description="Tailored solutions that empower your wealth management and growth ambitions."
+      description="Tailored solutions that empower your wealth management."
+      gridVariant="bento-grid"
+      features={[
+        { title: "Digital Banking", description: "Secure banking infrastructure.", imageSrc: "http://img.b2bpic.net/free-photo/3d-illustration-wrong-password-screen-red-lock_107791-16604.jpg", titleImageSrc: "http://img.b2bpic.net/free-photo/3d-illustration-wrong-password-screen-red-lock_107791-16604.jpg", buttonText: "Learn More" },
+        { title: "Analytics", description: "Data-driven insights.", imageSrc: "http://img.b2bpic.net/free-photo/dollar-sign-white-background_23-2147931149.jpg", titleImageSrc: "http://img.b2bpic.net/free-photo/dollar-sign-white-background_23-2147931149.jpg", buttonText: "Learn More" }
+      ]}
     />
   </div>
 
   <div id="metrics" data-section="metrics">
-      <MetricCardEleven
-      animationType="slide-up"
-      textboxLayout="default"
-      useInvertedBackground={false}
+      <MetricCardFourteen
+      tag="Proven Impact"
+      title="Numbers That Matter"
       metrics={[
-        { id: "m1", value: "$500M+", title: "Assets Managed", description: "Global reach in assets under careful management.", imageSrc: "http://img.b2bpic.net/free-photo/close-up-view-economy-concept_23-2148547923.jpg" },
-        { id: "m2", value: "99.9%", title: "Operational Uptime", description: "Reliable digital access when you need it most.", imageSrc: "http://img.b2bpic.net/free-photo/3d-futuristic-landscape-shiny-cubes-monotone_1048-12329.jpg" },
-        { id: "m3", value: "50+", title: "Global Markets", description: "Diverse market exposure across continents.", imageSrc: "http://img.b2bpic.net/free-photo/hand-pressing-envelope-that-is-sent-world_1232-278.jpg" }
+        { id: "1", value: "$500M+", description: "Assets Managed" },
+        { id: "2", value: "99.9%", description: "Operational Uptime" },
+        { id: "3", value: "50+", description: "Global Markets" }
       ]}
-      title="Our Impact in Numbers"
-      description="Proven results helping our clients achieve their long-term financial goals."
     />
   </div>
 
   <div id="socialProof" data-section="socialProof">
       <SocialProofOne
-      textboxLayout="default"
-      useInvertedBackground={true}
-      names={["Global Bank", "Trust Financial", "Market Insight", "Capital Growth", "Elite Capital", "Prime Ledger", "Secure Holdings"]}
+      names={["Global Bank", "Trust Financial", "Market Insight", "Capital Growth"]}
       title="Our Trusted Partners"
-      description="Trusted by global market leaders to provide secure financial outcomes."
     />
   </div>
 
   <div id="testimonials" data-section="testimonials">
-      <TestimonialCardTwelve
-      useInvertedBackground={false}
+      <TestimonialCardTwo
+      title="Client Success Stories"
+      animationType="depth-3d"
+      textboxLayout="default"
       testimonials={[
-        { id: "1", name: "Sarah Jenkins", imageSrc: "http://img.b2bpic.net/free-photo/portrait-successful-businesswoman-with-charming-smile-posing-street-with-interesting-architecture-background_613910-14034.jpg" },
-        { id: "2", name: "Michael Chen", imageSrc: "http://img.b2bpic.net/free-photo/smiling-business-leader-using-smartphone-lobby_1262-5625.jpg" },
-        { id: "3", name: "Robert Smith", imageSrc: "http://img.b2bpic.net/free-photo/portrait-senior-businesswoman-looking-camera-sitting-brainstorming-room-preparing-meeting-with-partners-manager-working-professional-start-up-financial-business-ready-conference_482257-13715.jpg" },
-        { id: "4", name: "Elena Rodriguez", imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-businessman-sitting-desk-table-business-company-office_482257-16773.jpg" },
-        { id: "5", name: "David Wilson", imageSrc: "http://img.b2bpic.net/free-photo/front-view-portrait-beautiful-woman_23-2148317338.jpg" }
+        { id: "1", name: "Sarah Jenkins", role: "Entrepreneur", testimonial: "The guidance provided was unmatched in precision.", imageSrc: "http://img.b2bpic.net/free-photo/portrait-successful-businesswoman-with-charming-smile-posing-street-with-interesting-architecture-background_613910-14034.jpg" }
       ]}
-      cardTitle="Client Success Stories"
-      cardTag="Testimonials"
-      cardAnimation="slide-up"
     />
   </div>
 
   <div id="faq" data-section="faq">
-      <FaqBase
-      faqsAnimation="slide-up"
-      textboxLayout="split"
-      useInvertedBackground={true}
-      faqs={[
-        { id: "faq-1", title: "How do we secure your assets?", content: "We employ enterprise-grade encryption and multi-layer authentication." },
-        { id: "faq-2", title: "Can I access my portfolio anytime?", content: "Yes, our client portal offers 24/7 access to your assets." },
-        { id: "faq-3", title: "Are there minimum investments?", content: "Our premium plans are tailored to individual financial profiles." },
-        { id: "faq-4", title: "How do I get started?", content: "Simply use the contact form to schedule your initial consultation with our wealth team." }
-      ]}
+      <FaqDouble
       title="Frequently Asked Questions"
-      description="Clear answers to help you navigate our financial services with confidence."
+      textboxLayout="split"
+      faqsAnimation="slide-up"
+      faqs={[
+        { id: "1", title: "Is my data secure?", content: "Yes, we use top-tier encryption." },
+        { id: "2", title: "Can I start small?", content: "Yes, we have plans for all stages." }
+      ]}
     />
   </div>
 
   <div id="contact" data-section="contact">
-      <ContactCenter
-      tag="Connect With Us"
-      title="Ready to Secure Your Future?"
-      description="Schedule a personal consultation with our experts to discuss your financial roadmap. Our team is ready to assist you 24/7."
-      background={{ variant: "sparkles-gradient" }}
-      useInvertedBackground={false}
-      inputPlaceholder="Enter your professional email"
-      buttonText="Get Free Consultation"
-      termsText="By clicking Get Free Consultation, you agree to our comprehensive terms of service."
+      <ContactCTA
+      tag="Contact Us"
+      title="Ready to get started?"
+      description="Let's build your financial future together today."
+      buttons={[{ text: "Schedule Consultation", href: "#contact" }]}
     />
   </div>
 
   <div id="footer" data-section="footer">
-      <FooterBaseCard
+      <FooterBase
       logoText="FinPremium"
       columns={[
-        { title: "Services", items: [{ label: "Wealth Management", href: "#features" }, { label: "Digital Banking", href: "#features" }, { label: "Asset Security", href: "#features" }] },
-        { title: "Support", items: [{ label: "Privacy Policy", href: "#" }, { label: "Terms of Service", href: "#" }, { label: "Help Center", href: "#" }] },
-        { title: "Company", items: [{ label: "About Us", href: "#about" }, { label: "Careers", href: "#" }, { label: "Contact", href: "#contact" }] }
+        { title: "Resources", items: [{ label: "Home", href: "/" }] }
       ]}
-      copyrightText="© 2025 FinPremium | Elite Financial Advisory. All Rights Reserved."
     />
   </div>
       </ReactLenis>
