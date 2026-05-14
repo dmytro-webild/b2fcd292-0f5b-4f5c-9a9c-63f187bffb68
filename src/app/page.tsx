@@ -2,10 +2,10 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import ContactCTA from '@/components/sections/contact/ContactCTA';
+import ContactSplit from '@/components/sections/contact/ContactSplit';
 import FaqSplitMedia from '@/components/sections/faq/FaqSplitMedia';
 import FeatureCardTwentySeven from '@/components/sections/feature/FeatureCardTwentySeven';
-import FooterLogoEmphasis from '@/components/sections/footer/FooterLogoEmphasis';
+import FooterBaseReveal from '@/components/sections/footer/FooterBaseReveal';
 import HeroSplitDualMedia from '@/components/sections/hero/HeroSplitDualMedia';
 import InlineImageSplitTextAbout from '@/components/sections/about/InlineImageSplitTextAbout';
 import MetricCardEleven from '@/components/sections/metrics/MetricCardEleven';
@@ -153,24 +153,23 @@ export default function LandingPage() {
   </div>
 
   <div id="contact" data-section="contact">
-      <ContactCTA
-      useInvertedBackground={false}
-      background={{ variant: "sparkles-gradient" }}
+      <ContactSplit
       tag="Connect With Us"
       title="Ready to Secure Your Future?"
       description="Schedule a personal consultation with our experts to discuss your financial roadmap."
-      buttons={[{ text: "Contact Us", href: "#" }]}
+      background={{ variant: "sparkles-gradient" }}
+      imageSrc="http://img.b2bpic.net/free-photo/modern-minimalist-office_23-2151780739.jpg"
     />
   </div>
 
   <div id="footer" data-section="footer">
-      <FooterLogoEmphasis
-      columns={[
-        { items: [{ label: "About Us", href: "#about" }, { label: "Services", href: "#features" }] },
-        { items: [{ label: "Privacy Policy", href: "#" }, { label: "Terms of Service", href: "#" }] },
-        { items: [{ label: "Careers", href: "#" }, { label: "Help Center", href: "#" }] }
-      ]}
+      <FooterBaseReveal
       logoText="FinPremium"
+      columns={[
+        { title: "Services", items: [{ label: "About Us", href: "#about" }, { label: "Features", href: "#features" }] },
+        { title: "Support", items: [{ label: "Privacy Policy", href: "#" }, { label: "Terms of Service", href: "#" }] },
+        { title: "Company", items: [{ label: "Careers", href: "#" }, { label: "Help Center", href: "#" }] }
+      ]}
     />
   </div>
       </ReactLenis>
