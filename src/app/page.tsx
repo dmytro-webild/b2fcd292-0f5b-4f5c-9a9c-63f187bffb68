@@ -159,6 +159,7 @@ export default function LandingPage() {
       description="Schedule a personal consultation with our experts to discuss your financial roadmap."
       background={{ variant: "sparkles-gradient" }}
       imageSrc="http://img.b2bpic.net/free-photo/modern-minimalist-office_23-2151780739.jpg"
+      useInvertedBackground={false}
     />
   </div>
 
