@@ -2,10 +2,10 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import ContactSplit from '@/components/sections/contact/ContactSplit';
-import FaqSplitMedia from '@/components/sections/faq/FaqSplitMedia';
+import ContactCenter from '@/components/sections/contact/ContactCenter';
+import FaqBase from '@/components/sections/faq/FaqBase';
 import FeatureCardTwentySeven from '@/components/sections/feature/FeatureCardTwentySeven';
-import FooterBaseReveal from '@/components/sections/footer/FooterBaseReveal';
+import FooterBaseCard from '@/components/sections/footer/FooterBaseCard';
 import HeroSplitDualMedia from '@/components/sections/hero/HeroSplitDualMedia';
 import InlineImageSplitTextAbout from '@/components/sections/about/InlineImageSplitTextAbout';
 import MetricCardEleven from '@/components/sections/metrics/MetricCardEleven';
@@ -136,41 +136,43 @@ export default function LandingPage() {
   </div>
 
   <div id="faq" data-section="faq">
-      <FaqSplitMedia
+      <FaqBase
+      faqsAnimation="slide-up"
       textboxLayout="split"
       useInvertedBackground={true}
       faqs={[
         { id: "faq-1", title: "How do we secure your assets?", content: "We employ enterprise-grade encryption and multi-layer authentication." },
         { id: "faq-2", title: "Can I access my portfolio anytime?", content: "Yes, our client portal offers 24/7 access to your assets." },
-        { id: "faq-3", title: "Are there minimum investments?", content: "Our premium plans are tailored to individual financial profiles." }
+        { id: "faq-3", title: "Are there minimum investments?", content: "Our premium plans are tailored to individual financial profiles." },
+        { id: "faq-4", title: "How do I get started?", content: "Simply use the contact form to schedule your initial consultation with our wealth team." }
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/piggy-bank-finance-savings-concept_53876-127188.jpg"
       title="Frequently Asked Questions"
       description="Clear answers to help you navigate our financial services with confidence."
-      faqsAnimation="slide-up"
-      imageAlt="financial support concept"
     />
   </div>
 
   <div id="contact" data-section="contact">
-      <ContactSplit
+      <ContactCenter
       tag="Connect With Us"
       title="Ready to Secure Your Future?"
-      description="Schedule a personal consultation with our experts to discuss your financial roadmap."
+      description="Schedule a personal consultation with our experts to discuss your financial roadmap. Our team is ready to assist you 24/7."
       background={{ variant: "sparkles-gradient" }}
-      imageSrc="http://img.b2bpic.net/free-photo/modern-minimalist-office_23-2151780739.jpg"
       useInvertedBackground={false}
+      inputPlaceholder="Enter your professional email"
+      buttonText="Get Free Consultation"
+      termsText="By clicking Get Free Consultation, you agree to our comprehensive terms of service."
     />
   </div>
 
   <div id="footer" data-section="footer">
-      <FooterBaseReveal
+      <FooterBaseCard
       logoText="FinPremium"
       columns={[
-        { title: "Services", items: [{ label: "About Us", href: "#about" }, { label: "Features", href: "#features" }] },
-        { title: "Support", items: [{ label: "Privacy Policy", href: "#" }, { label: "Terms of Service", href: "#" }] },
-        { title: "Company", items: [{ label: "Careers", href: "#" }, { label: "Help Center", href: "#" }] }
+        { title: "Services", items: [{ label: "Wealth Management", href: "#features" }, { label: "Digital Banking", href: "#features" }, { label: "Asset Security", href: "#features" }] },
+        { title: "Support", items: [{ label: "Privacy Policy", href: "#" }, { label: "Terms of Service", href: "#" }, { label: "Help Center", href: "#" }] },
+        { title: "Company", items: [{ label: "About Us", href: "#about" }, { label: "Careers", href: "#" }, { label: "Contact", href: "#contact" }] }
       ]}
+      copyrightText="© 2025 FinPremium | Elite Financial Advisory. All Rights Reserved."
     />
   </div>
       </ReactLenis>
